@@ -1,5 +1,6 @@
 const INIT_STATE = {
   carts: [],
+   orders: JSON.parse(localStorage.getItem("orders")) || []
 };
 export const cartreducer = (state = INIT_STATE, action) => {
   switch (action.type) {
@@ -34,6 +35,8 @@ return {
     carts:[...state.carts]
 }
 
+
+
 }
 else if(state.carts[IteamIndex_dec].qnty ===1){
       
@@ -44,6 +47,19 @@ return{
 }
 }
 
+ case "SAVE_ORDER":
+      const updatedOrders = [...state.orders, action.payload];
+      localStorage.setItem("orders", JSON.stringify(updatedOrders));
+      return {
+        ...state,
+        orders: updatedOrders
+      };
+
+case "EMPTY_CART":
+      return {
+        ...state,
+        carts: []
+      };
 
     default:
       return state;

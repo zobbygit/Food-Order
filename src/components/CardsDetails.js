@@ -41,11 +41,41 @@ const remove=(item)=>{
   dispatch(REMOVE(item))
 }
 
+const [rating, setRating] = useState(0);
+const [comment, setComment] = useState('');
+const [reviews, setReviews] = useState([]);
+
+const handleReviewSubmit = (e) => {
+  e.preventDefault();
+
+  if (rating === 0 || comment.trim() === '') {
+    alert("Please provide a rating and comment.");
+    return;
+  }
+
+  const newReview = {
+    id: Date.now(),
+    itemId: id,
+    rating,
+    comment
+  };
+
+  const updatedReviews = [...reviews, newReview];
+  setReviews(updatedReviews);
+  localStorage.setItem("reviews", JSON.stringify(updatedReviews));
+
+  // Reset
+  setRating(0);
+  setComment('');
+};
 
 
-useEffect(()=>{
+useEffect(() => {
   compare();
-},[id])
+  const savedReviews = JSON.parse(localStorage.getItem("reviews")) || [];
+  setReviews(savedReviews);
+}, [id]);
+
 
 
 
@@ -57,6 +87,7 @@ useEffect(()=>{
 </h2>
 <section className="container mt-3">
 <div className="iteamsdetails" >
+  
 
 {
   data.map((ele)=>{
@@ -94,6 +125,57 @@ useEffect(()=>{
 </tr>
 
 </Table>
+
+<hr />
+<h5>Add a Review</h5>
+<form onSubmit={handleReviewSubmit}>
+  <div className="mb-2">
+    <label>Rating: </label>
+    <select className="form-select w-25" value={rating} onChange={(e) => setRating(Number(e.target.value))}>
+      <option value="0">Select</option>
+      <option value="1">⭐</option>
+      <option value="2">⭐⭐</option>
+      <option value="3">⭐⭐⭐</option>
+      <option value="4">⭐⭐⭐⭐</option>
+      <option value="5">⭐⭐⭐⭐⭐</option>
+    </select>
+  </div>
+
+  <div className="mb-2">
+    <textarea
+      className="form-control"
+      placeholder="Write your review"
+      value={comment}
+      onChange={(e) => setComment(e.target.value)}
+      rows={3}
+    ></textarea>
+  </div>
+
+  <button type="submit" className="btn btn-success">Submit Review</button>
+</form>
+
+{/* ✅ Show Existing Reviews */}
+<div className="mt-4">
+  <h5>Reviews:</h5>
+  {reviews.filter(r => r.itemId === id).length === 0 ? (
+    <p>No reviews yet.</p>
+  ) : (
+    reviews
+      .filter(r => r.itemId === id)
+      .map(r => (
+        <div key={r.id} className="border p-2 mb-2">
+          <p className="mb-1"><b>Rating:</b> {"⭐".repeat(r.rating)}</p>
+          <p className="mb-0"><b>Review:</b> {r.comment}</p>
+        </div>
+      ))
+  )}
+</div>
+
+
+
+
+
+
 </div>
 
 
@@ -105,10 +187,31 @@ useEffect(()=>{
   </div>
 
 
+{
+  data.map((ele) => {
+    return (
+      <>
+        {/* ...existing content... */}
+        <div className="text-center mt-4">
+          <button
+            className="btn btn-success"
+           onClick={() => history("/checkout")}
+          >
+            Checkout
+          </button>
+        </div>
+      </>
+    );
+  })
+}
+
+
+
 
 </section>
     </div>
     </div>
+    
   )
 }
 

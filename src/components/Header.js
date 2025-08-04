@@ -59,6 +59,9 @@ useEffect(()=>{
             <NavLink to="/" className="text-decoration-none text-light">
               Home
             </NavLink>
+            <NavLink to="/orders" className="text-decoration-none text-light mx-2">
+  My Orders
+</NavLink>
           </Nav>
 
           <Badge

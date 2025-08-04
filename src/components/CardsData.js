@@ -107,6 +107,121 @@ const Cardsdata = [
         arrimg: "https://b.zmtcdn.com/data/o2_assets/4bf016f32f05d26242cea342f30d47a31595763089.png?output-format=webp",
          qnty:0
     },
+
+
+    {
+        id:10,
+        rname:"Chai Shai",
+        imgdata:"https://static.vecteezy.com/system/resources/thumbnails/050/751/240/small/cup-of-milk-tea-with-spices-like-karak-chai-isolated-on-white-background-photo.jpg",
+        address:"Pizza , Burger , Fish",
+        somedata:"250 +  order placed from here recently",
+        price:50,
+        rating:"4.4",
+        qnty:0
+
+
+
+    },
+
+    {
+            
+        id: 11,
+        rname: "Pizza Nation",
+        imgdata: "https://api.pizzahut.io/v1/content/en-in/in-1/images/pizza/southern-fiery-paneer.2016b6a53c922daa654e3ae70867ee2a.1.jpg",
+        address: "Pizza, Italian, Fast Food",
+        delimg: "",
+        somedata: "3100+ orders placed from here recently",
+        price: 250,
+        rating: "4.2",
+        arrimg: "",
+        qnty: 0
+    },
+    {
+        
+        id: 12,
+        rname: "Tandoori House",
+        imgdata: "https://blog.swiggy.com/wp-content/uploads/2024/11/Image-2_-Tandoori-chicken-3-1024x538.png",
+        address: "North Indian, Tandoori, Biryani",
+        delimg: "",
+        somedata: "1800+ orders placed from here recently",
+        price: 180,
+        rating: "4.0",
+        arrimg: "",
+        qnty: 0
+    },
+        {
+        id: 13,
+        rname: "Chinese Wok",
+        imgdata: "https://www.thechairmansbao.com/wp-content/uploads/2024/05/Ancient-Chinese-Food-e1716538138931.jpeg",
+        address: "Chinese, Noodles, Momos",
+        delimg: "",
+        somedata: "2700+ orders placed from here recently",
+        price: 150,
+        rating: "3.9",
+        arrimg: "",
+        qnty: 0
+    },
+    {
+        id: 14,
+        rname: "Sweet Tooth",
+        imgdata: "https://nfcihospitality.com/wp-content/uploads/2022/11/Phirni-1024x576.jpg",
+        address: "Desserts, Ice Cream, Beverages",
+        delimg: "",
+        somedata: "2200+ orders placed from here recently",
+        price: 120,
+        rating: "4.4",
+        arrimg: "",
+        qnty: 0
+    },
+    {
+        id: 15,
+        rname: "Healthy Bites",
+        imgdata: "https://cookieandkate.com/images/2017/03/italian-chopped-salad-vegetarian.jpg",
+        address: "Salads, Juices, Healthy Food",
+        delimg: "",
+        somedata: "950+ orders placed from here recently",
+        price: 200,
+        rating: "4.1",
+        arrimg: "",
+        qnty: 0
+    },
+{
+    id: 16,
+    rname: "Roll Express",
+    imgdata: "https://www.keventer.com/wp-content/uploads/2024/10/Malabar-paratha-kathi-roll-banner.jpg",
+    address: "Rolls, Kathi Rolls, Fast Food",
+    delimg: "",
+    somedata: "1600+ orders placed from here recently",
+    price: 90,
+    rating: "4.0",
+    arrimg: "",
+    qnty: 0
+},
+
+{
+    id: 17,
+    rname: "Spice Junction",
+    imgdata: "https://www.yellowthyme.com/wp-content/uploads/2023/02/Ragi-Dosa-idli-batter-07921.jpg",
+    address: "South Indian, Dosa, Idli",
+    delimg: "",
+    somedata: "2000+ orders placed from here recently",
+    price: 110,
+    rating: "3.7",
+    arrimg: "",
+    qnty: 0
+},
+{
+    id: 18,
+    rname: "Urban Tandoor",
+    imgdata: "https://ik.imagekit.io/iwcam3r8ka/prod/blog-header/202501/6eb01dac-9999-4b5f-b076-b7f690acfd77.jpg",
+    address: "Tandoori, North Indian, Kebabs",
+    delimg: "",
+    somedata: "2750+ orders placed from here recently",
+    price: 210,
+    rating: "4.3",
+    arrimg: "",
+    qnty: 0
+}
 ];
 
 export default Cardsdata;

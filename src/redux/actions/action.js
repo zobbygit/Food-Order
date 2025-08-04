@@ -18,3 +18,17 @@ export const REMOVE =(iteam)=>{
         payload:iteam
     }
 }
+export const EMPTY = () => {
+  return {
+    type: "EMPTY_CART"
+  };
+  
+};
+
+// action.js
+export const SAVE_ORDER = (order) => {
+  return {
+    type: "SAVE_ORDER",
+    payload: order
+  };
+};
