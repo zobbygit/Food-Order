@@ -61,6 +61,14 @@ case "EMPTY_CART":
         carts: []
       };
 
+
+
+  case "REMOVE_ORDER":
+  return {
+    ...state,
+    orders: action.payload
+  };
+
     default:
       return state;
   }
