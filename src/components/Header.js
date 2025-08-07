@@ -21,6 +21,7 @@ const getdata = useSelector((state) => state.cartreducer.carts);
 console.log(getdata);
 
 const dispatch=useDispatch();
+const auth = useSelector(state => state.auth);
 
 
   const [anchorEl, setAnchorEl] = useState(null);
@@ -50,6 +51,27 @@ useEffect(()=>{
 
   return (
     <>
+<div className="d-flex align-items-center ms-auto">
+  {auth.isAuthenticated ? (
+    <button className="btn btn-danger mx-2" onClick={() => dispatch({ type: "LOGOUT" })}>
+      Logout
+    </button>
+  ) : (
+    <>
+      <NavLink to="/login">
+      <button className="btn btn-outline-danger mx-2">Login</button>
+      </NavLink>
+      <NavLink to="/signup">
+        <button className="btn btn-outline-danger mx-2">Signup</button>
+      </NavLink>
+    </>
+  )}
+</div>
+
+
+
+
+
       <Navbar bg="dark" data-bs-theme="dark" style={{ height: "60px" }}>
         <Container>
           <NavLink to="/" className="text-decoration-none text-light mx-3">
@@ -73,10 +95,8 @@ useEffect(()=>{
             aria-expanded={open ? "true" : undefined}
             onClick={handleClick}
           >
-            <i
-              class="fa-solid fa-cart-shopping text-light"
-              style={{ fontSize: 25, cursor: "pointer" }}
-            ></i>
+           <i className="fa-solid fa-cart-shopping text-light" style={{ fontSize: 25, cursor: "pointer" }}></i>
+
           </Badge>
         </Container>
         <Menu

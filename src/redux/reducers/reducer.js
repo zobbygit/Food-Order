@@ -18,6 +18,7 @@ export const cartreducer = (state = INIT_STATE, action) => {
         }
     }
     case "RMV_CART":
+      
 const data=state.carts.filter((el)=>el.id !==action.payload)
 return{
     ...state,
