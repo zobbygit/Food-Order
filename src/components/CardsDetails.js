@@ -106,7 +106,7 @@ useEffect(() => {
   <p><b>Price</b>: {ele.price}</p>
   <p><b>Dishes</b>: {ele.address}</p>
   <p><b>Total</b>: ₹{ele.price * ele.qnty}</p>
-<div className='mt-5 d-flex justify-content-between align-items-center ' style={{width:100,cursor:"pointer",background:"#ddd",color:"#111"}}>
+<div className='mt-5 d-flex justify-content-between align-items-center ' style={{width:100,cursor:"pointer",background:"white",color:"#111"}}>
 <span style={{fontSize:24}} onClick={ele.qnty <=1 ? ()=>dlt(ele.id):()=> remove(ele)}>-</span>
 <span style={{fontSize:22}}>{ele.qnty}</span>
 <span style={{fontSize:24}} onClick={()=>send(ele)}>+</span>
@@ -118,7 +118,7 @@ useEffect(() => {
   </td>
 
   <td>
-    <p><b>Rating :</b> <span style={{background:"green",color:"#fff",padding:"2px 5px" , borderRadius:"5px"}}>{ele.rating} ★ </span> </p>
+    <p><b>Rating :</b> <span className='rating-badge' style={{background:"white",color:"#fff",padding:"2px 5px" , borderRadius:"5px"}}>{ele.rating} ★ </span> </p>
     <p><b>Order Review  :</b> <span >{ele.somedata}</span> </p>
     <p><b>Remove: </b> <span ><i className='fas fa-trash' onClick={()=>dlt(ele.id)} style={{color:"red",fontSize:20,cursor:"pointer"}}>  </i></span> </p>
   </td>

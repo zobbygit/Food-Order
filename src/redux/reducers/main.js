@@ -1,11 +1,11 @@
 import {combineReducers} from "redux";
 import { cartreducer } from "./reducer";
-import { authReducer } from "./authReducer";
+// import { authReducer } from "./authReducer";
 
 
 const rootred=combineReducers({
     cartreducer,
-    auth: authReducer,
+    // auth: authReducer,
 
 
 });

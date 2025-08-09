@@ -23,6 +23,7 @@ const Cards = () => {
   );
 
   return (
+    <div className='main-content'>
     <div className="container mt-3">
       <h2 className="text-center">Add to Cart and Place Order from Your Favorite Restaurant</h2>
 
@@ -72,6 +73,7 @@ const Cards = () => {
           <h5 className="text-center text-danger mt-4">No items found!</h5>
         )}
       </div>
+    </div>
     </div>
   );
 };

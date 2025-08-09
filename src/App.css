@@ -24,6 +24,12 @@
   font-size: calc(10px + 2vmin);
   color: white;
 }
+.rating-badge {
+  background-color: white !important;
+  color: black !important; /* so stars are visible */
+  padding: 2px 5px;
+  border-radius: 5px;
+}
 
 .App-link {
   color: #61dafb;
